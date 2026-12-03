@@ -12,7 +12,18 @@ The instructions and skills I give coding agents (Claude Code, Codex, Factory). 
 | [`vps-deploy`](skills/vps-deploy/SKILL.md) | Connecting to and deploying onto a small shared Linux server |
 | [`avoid-slop`](skills/avoid-slop/SKILL.md) | Writing prose a person will read, without AI writing tells |
 
-[`AGENTS.md`](AGENTS.md) is my global instruction file with personal paths, accounts and servers replaced by `<placeholders>`.
+[`AGENTS.md`](AGENTS.md) is my global instruction file with personal paths, accounts and servers replaced by `<placeholders>`. It holds what every task needs and points to the topic files in [`instructions/`](instructions/):
+
+| File | Covers |
+| --- | --- |
+| [`design-ui.md`](instructions/design-ui.md) | UI and design work: Impeccable as the process, Mobbin screens as inspiration, shadcn on Base UI with Animate UI, the checks before showing |
+| [`code-review.md`](instructions/code-review.md) | CodeRabbit reviews, judging findings, CodeRabbit Verify |
+| [`api-keys.md`](instructions/api-keys.md) | Creating, storing and rotating API keys |
+| [`readme-rules.md`](instructions/readme-rules.md) | What a project README contains |
+| [`agent-setup.md`](instructions/agent-setup.md) | Keeping MCP servers, skills and instructions in step across agents |
+| [`this-mac.md`](instructions/this-mac.md) | Blocked macOS paths and the Obsidian vault |
+
+The private server guide that `AGENTS.md` mentions is not published.
 
 ## Install
 
@@ -23,7 +34,7 @@ git clone https://github.com/sreenivasanac/agent-skills.git
 ln -s "$PWD/agent-skills/skills/macos-app" ~/.claude/skills/macos-app
 ```
 
-Codex reads `~/.codex/skills`, Factory `~/.factory/skills`. For `AGENTS.md`, copy it to `~/.agents/AGENTS.md`, fill in the placeholders, and import it from `~/.claude/CLAUDE.md` with `@~/.agents/AGENTS.md`.
+Codex reads `~/.codex/skills`, Factory `~/.factory/skills`. For the instructions, copy `AGENTS.md` and the files in `instructions/` into `~/.agents/`, fill in the placeholders, and import `AGENTS.md` from `~/.claude/CLAUDE.md` with `@~/.agents/AGENTS.md`.
 
 ## Other skills I use
 
