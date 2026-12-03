@@ -52,7 +52,7 @@ Keys in general:
 - Before building something new, look for existing projects and services, and give me the options with prices.
 - Do the work yourself wherever a CLI, MCP or API allows it (DNS records, cloud resources, merges). Hand me manual steps only for what you cannot do (a sign-in, typing a secret), with the exact command or the exact field and value. If the job needs a tool you lack, offer to install its CLI or MCP rather than giving me console steps.
 - Subagents: search and read-only exploration run on the strongest model; design and implementation keep the session's model unless I say otherwise.
-- UI work: load the `ui-craft` skill first.
+- UI work: load the `impeccable` skill first and follow "Design and UI" below.
 - A native macOS app (new, or its signing, permissions, release, updates or launch): load the `macos-app` skill first.
 - An iPhone app: load the `ios-app` skill first. An Android app: load the `android-app` skill first.
 - 3D work (a game world, scene, environment, terrain, level or anything rendered with three.js, react-three-fiber or WebGPU): load the `world-taste` skill first and follow its process, including the browser check.
@@ -63,6 +63,23 @@ Keys in general:
 - Comment the intent of non-obvious functions and blocks.
 - Keep configuration and branding in constants that are easy to change.
 - When moving or renaming many files, use `git mv` so Git records renames.
+
+## Design and UI
+
+For anything a person will look at: a page, screen, component, form, empty state or chart. [Impeccable](https://impeccable.style) is the design process: it sets the direction, builds and refines. Real app screens from Mobbin feed it as inspiration. I chose this after a blind side-by-side test in which an Impeccable build beat one from my own rule-book skill on distinctiveness and fit to the brief; mine read as a Linear clone.
+
+- Order of work:
+  1. Load `impeccable` and read the project's `PRODUCT.md` and `DESIGN.md`. A project with no `PRODUCT.md` gets one from Impeccable's `init`; its interview questions are part of my clarifying round.
+  2. Before Impeccable's direction step, pull 4 to 8 Mobbin screens (`mobbin` MCP) of the same kind of surface, plus a few from neighbouring categories. Note each pick (app, screen, link, what to take) in `.impeccable/reference/` and keep that folder out of git. Their flows go into the build; their visual ideas can ground Impeccable's candidate directions. Inspiration, never copied; Impeccable's roll still picks the direction.
+  3. A new surface or a redesign: Impeccable's new-work playbook, including its direction step, with the online catalog on. Show me the dealt direction, its challengers and the Mobbin screens behind it before building, unless I said to carry on.
+  4. A change to an existing screen: the Impeccable command that fits (`polish`, `harden`, `clarify`, `layout`, `typeset` and the rest), inside that product's design system.
+- Don't sign in to Impeccable or install its per-edit hooks; run its detector once on the finished pages instead.
+- `DESIGN.md` is the project's design system and `PRODUCT.md` its users, jobs and constraints. Never regenerate an existing `DESIGN.md` without asking. When I correct a design choice, add the rule to `DESIGN.md` in the same turn. Screens use token names, never a raw hex value or one-off spacing.
+- In an existing product its design system wins: don't swap its component library or restyle what works unless I ask.
+- New React web project: shadcn/ui from `shadcn/create` on Base UI, styled to the direction Impeccable chose. Add components through the `shadcn` MCP or CLI; don't hand-write a dialog, menu, combobox, toast, drawer, date picker or data grid. Animate them with [Animate UI](https://animate-ui.com) (`npx @animate-ui/cli@latest animate all`), and Motion for anything it doesn't cover.
+- Choices of taste or money (component base, fonts, icons, motion library, a paid kit) are mine: offer two or three with your default and the price. My repos are public: check a paid kit's licence before proposing it.
+- UX is part of the design: empty, loading, error and offline states; keyboard use with a visible focus style; 44 px touch targets; WCAG contrast; `prefers-reduced-motion`; real copy and worst-case data. A flow that spends money or can't be undone gets an explicit choice with a required reason, never a one-tap approve.
+- Before showing me: `impeccable detect` on each page at 1440 and 390 px wide; a real browser at 1440, 768 and 390 px with a clean console; and Impeccable's finish review by a fresh agent that also checks the product rules in `PRODUCT.md`.
 
 ## README
 
