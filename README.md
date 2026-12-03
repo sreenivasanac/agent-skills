@@ -29,6 +29,9 @@ Codex reads `~/.codex/skills`, Factory `~/.factory/skills`. For `AGENTS.md`, cop
 
 These belong to their authors; install them from the source:
 
+- `impeccable` (my design process): [pbakaus/impeccable](https://github.com/pbakaus/impeccable)
+- `shadcn`: [shadcn-ui/ui](https://github.com/shadcn-ui/ui)
+- `animate`, `animate-expo`, `animation-performance`, `break-ui`, `fix-layout-shift`, `gestures`, `learn-taste`, `mobile-native`, `review-animations`, `write-swift`: [emilkowalski/skills](https://github.com/emilkowalski/skills)
 - `vercel-react-best-practices`, `vercel-composition-patterns`, `vercel-react-native-skills`, `web-design-guidelines`: [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills)
 - `api-design`: [affaan-m/ECC](https://github.com/affaan-m/ECC)
 - `coderabbit-review`, `autofix`: [coderabbitai/skills](https://github.com/coderabbitai/skills)
