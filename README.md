@@ -49,6 +49,7 @@ These belong to their authors; install them from the source:
 - `anatomy`: [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)
 - `anatomy-asset`: [Teddarific/skills](https://github.com/Teddarific/skills)
 - `earshot`, `real-sound`: [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
+- `extract-taste`, `fixing-metadata`, `device-frames`, `photographing-software`, `filming-software`: [ibelick/skills](https://github.com/ibelick/skills)
 
 ## Credits and licence
 
