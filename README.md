@@ -25,6 +25,8 @@ The instructions and skills I give coding agents (Claude Code, Codex, Factory). 
 
 The private server guide that `AGENTS.md` mentions is not published.
 
+[t3-harness](https://github.com/sreenivasanac/t3-harness) is the multi-model coding workflow for T3 Code that runs these instructions step by step: plan, mockups, build, cross-vendor review, tests, PR and deploy.
+
 ## Install
 
 Copy or symlink a skill folder into the folder your agent reads skills from:
@@ -50,6 +52,9 @@ These belong to their authors; install them from the source:
 - `anatomy-asset`: [Teddarific/skills](https://github.com/Teddarific/skills)
 - `earshot`, `real-sound`: [Leonxlnx/earshot](https://github.com/Leonxlnx/earshot)
 - `extract-taste`, `fixing-metadata`, `device-frames`, `photographing-software`, `filming-software`: [ibelick/skills](https://github.com/ibelick/skills)
+- `diagnosing-bugs`, `tdd`, `writing-for-agents`: [mattpocock/skills](https://github.com/mattpocock/skills)
+- `prove-it`: [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)
+- `interrogate`, `blast-radius`, `correct`, `reflect` (adapted to my setup): [mariusflorescu/pstack-t3](https://github.com/mariusflorescu/pstack-t3)
 
 ## Credits and licence
 
